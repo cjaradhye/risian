@@ -1,0 +1,29 @@
+[
+  {
+    "run_id": "20251002-123102-1fd6f2b3",
+    "timestamp": "2025-10-02T12:31:02.000382",
+    "filename": "test_data.csv",
+    "status": "completed",
+    "model": "CHAINLADDER",
+    "total_reserves": -430.43478260869574,
+    "finished_at": "2025-10-02T12:31:05.319772"
+  },
+  {
+    "run_id": "20251002-122002-3983c981",
+    "timestamp": "2025-10-02T12:20:02.428375",
+    "filename": "claims.csv",
+    "status": "completed",
+    "model": "CHAINLADDER",
+    "total_reserves": 1708.508484487399,
+    "finished_at": "2025-10-02T12:20:04.682213"
+  },
+  {
+    "run_id": "20251002-121736-be1a58da",
+    "timestamp": "2025-10-02T12:17:36.426406",
+    "filename": "claims.csv",
+    "status": "running",
+    "model": null,
+    "total_reserves": null,
+    "finished_at": null
+  }
+]

@@ -1,9 +1,15 @@
 # src/visuals.py
+import matplotlib
+matplotlib.use('Agg')  # Use non-GUI backend to prevent thread issues
 import matplotlib.pyplot as plt
+import matplotlib.dates as mdates
 import seaborn as sns
 import pandas as pd
 import numpy as np
+from datetime import datetime, timedelta
 import os
+import io
+import base64
 
 # Ensure output directory exists
 os.makedirs("outputs", exist_ok=True)

@@ -1,0 +1,101 @@
+INFO:     Started server process [32748]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:57342 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57343 - "POST /upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57344 - "GET /status/20251002-122002-3983c981?tail_lines=5 HTTP/1.1" 200 OK
+
+============================================================
+🚀 RISIAN - AGENTIC ACTUARIAL ANALYSIS
+============================================================
+
+📊 STEP 1: DATA INSPECTION
+------------------------------
+🔍 Loading and inspecting data...
+==================================================
+DATA INSPECTION REPORT
+==================================================
+Shape: (10, 4)
+
+Null values:
+AccidentYear       0
+DevYear            0
+IncrementalPaid    0
+Premium            0
+dtype: int64
+
+Accident Years: [np.int64(2017), np.int64(2018), np.int64(2019), np.int64(2020)]
+Development Years: [np.int64(0), np.int64(1), np.int64(2), np.int64(3)]
+
+Basic Statistics:
+       IncrementalPaid      Premium
+count        10.000000    10.000000
+mean        870.000000  1250.000000
+std         291.738086    52.704628
+min         400.000000  1200.000000
+25%         650.000000  1200.000000
+50%         925.000000  1250.000000
+75%        1075.000000  1287.500000
+max        1250.000000  1350.000000
+
+First few rows:
+   AccidentYear  DevYear  IncrementalPaid  Premium
+0          2017        0             1000     1200
+1          2017        1              800     1200
+2          2017        2              600     1200
+3          2017        3              400     1200
+4          2018        0             1100     1250
+==================================================
+
+🧹 STEP 2: DATA CLEANING
+------------------------------
+✅ Data cleaned successfully
+
+🤖 STEP 3: AI MODEL SELECTION
+------------------------------
+🤖 LLM Agent: No OpenAI API key found, using rule-based decision
+✅ Selected Model: CHAINLADDER
+📝 Reasoning: Standard chain-ladder method suitable for traditional triangle data with clear development pattern
+
+📐 STEP 4: ACTUARIAL MODELING
+------------------------------
+🔧 Building cumulative triangle...
+📊 Computing development factors...
+🎯 Projecting ultimate claims...
+💰 Calculating reserves...
+✅ Chain-Ladder analysis complete
+
+📈 STEP 5: VISUALIZATION GENERATION
+------------------------------
+
+==================================================
+GENERATING VISUALIZATIONS
+==================================================
+Triangle heatmap saved to outputs/triangle.png
+Reserves chart saved to outputs/reserves.png
+INFO:     127.0.0.1:57346 - "GET /status/20251002-122002-3983c981?tail_lines=5 HTTP/1.1" 200 OK
+Development factors chart saved to outputs/development_factors.png
+Summary table saved to outputs/summary_table.png
+==================================================
+
+📝 STEP 6: AI-POWERED EXPLANATION
+------------------------------
+📄 Executive summary saved to outputs/explanation_20251002_122004.txt
+
+🎉 ANALYSIS COMPLETE!
+============================================================
+📊 Total Reserve Required: $1,709
+📈 Ultimate Claims: $10,409
+📋 Reports saved to outputs/ directory
+🤖 AI-powered insights included
+============================================================
+INFO:     127.0.0.1:57348 - "GET /status/20251002-122002-3983c981?tail_lines=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57349 - "GET /results/20251002-122002-3983c981 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57350 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57361 - "GET /download/20251002-122002-3983c981 HTTP/1.1" 500 Internal Server Error
+INFO:     Shutting down
+INFO:     Waiting for background tasks to complete. (CTRL+C to force quit)
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [32748]
