@@ -5,3 +5,5 @@ __pycache__/
 .DS_Store
 outputs/*.png
 outputs/*.txt
+outputs/runs/*/
+!outputs/runs/.gitkeep
