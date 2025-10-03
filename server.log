@@ -1,10 +1,9 @@
-INFO:     Started server process [32748]
+INFO:     Started server process [74776]
 INFO:     Waiting for application startup.
 INFO:     Application startup complete.
-INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
-INFO:     127.0.0.1:57342 - "GET /health HTTP/1.1" 200 OK
-INFO:     127.0.0.1:57343 - "POST /upload HTTP/1.1" 200 OK
-INFO:     127.0.0.1:57344 - "GET /status/20251002-122002-3983c981?tail_lines=5 HTTP/1.1" 200 OK
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49860 - "OPTIONS /upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49892 - "POST /upload HTTP/1.1" 200 OK
 
 ============================================================
 🚀 RISIAN - AGENTIC ACTUARIAL ANALYSIS
@@ -74,14 +73,13 @@ GENERATING VISUALIZATIONS
 ==================================================
 Triangle heatmap saved to outputs/triangle.png
 Reserves chart saved to outputs/reserves.png
-INFO:     127.0.0.1:57346 - "GET /status/20251002-122002-3983c981?tail_lines=5 HTTP/1.1" 200 OK
 Development factors chart saved to outputs/development_factors.png
 Summary table saved to outputs/summary_table.png
 ==================================================
 
 📝 STEP 6: AI-POWERED EXPLANATION
 ------------------------------
-📄 Executive summary saved to outputs/explanation_20251002_122004.txt
+📄 Executive summary saved to outputs/explanation_20251002_204830.txt
 
 🎉 ANALYSIS COMPLETE!
 ============================================================
@@ -90,12 +88,533 @@ Summary table saved to outputs/summary_table.png
 📋 Reports saved to outputs/ directory
 🤖 AI-powered insights included
 ============================================================
-INFO:     127.0.0.1:57348 - "GET /status/20251002-122002-3983c981?tail_lines=5 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:57349 - "GET /results/20251002-122002-3983c981 HTTP/1.1" 200 OK
-INFO:     127.0.0.1:57350 - "GET /history HTTP/1.1" 200 OK
-INFO:     127.0.0.1:57361 - "GET /download/20251002-122002-3983c981 HTTP/1.1" 500 Internal Server Error
-INFO:     Shutting down
-INFO:     Waiting for background tasks to complete. (CTRL+C to force quit)
-INFO:     Waiting for application shutdown.
-INFO:     Application shutdown complete.
-INFO:     Finished server process [32748]
+INFO:     127.0.0.1:50126 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50126 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50126 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50198 - "POST /upload HTTP/1.1" 200 OK
+
+============================================================
+🚀 RISIAN - AGENTIC ACTUARIAL ANALYSIS
+============================================================
+
+📊 STEP 1: DATA INSPECTION
+------------------------------
+🔍 Loading and inspecting data...
+==================================================
+DATA INSPECTION REPORT
+==================================================
+Shape: (16, 4)
+
+Null values:
+AccidentYear       0
+DevYear            0
+IncrementalPaid    0
+Premium            0
+dtype: int64
+
+Accident Years: [np.int64(2017), np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022)]
+Development Years: [np.int64(0), np.int64(1), np.int64(2), np.int64(3)]
+
+Basic Statistics:
+INFO:     127.0.0.1:50198 - "OPTIONS /status/20251002-204935-d743068e?tail_lines=10 HTTP/1.1" 200 OK
+       IncrementalPaid      Premium
+count        16.000000    16.000000
+mean        896.875000  1256.250000
+std         261.705146    47.871355
+min         400.000000  1200.000000
+25%         750.000000  1200.000000
+50%         925.000000  1250.000000
+75%        1100.000000  1300.000000
+max        1250.000000  1350.000000
+
+First few rows:
+   AccidentYear  DevYear  IncrementalPaid  Premium
+0          2020        0             1200     1300
+1          2020        1              900     1300
+2          2020        2              600     1300
+3          2021        0             1100     1250
+4          2021        1              800     1250
+==================================================
+
+🧹 STEP 2: DATA CLEANING
+------------------------------
+✅ Data cleaned successfully
+
+🤖 STEP 3: AI MODEL SELECTION
+------------------------------
+🤖 LLM Agent: No OpenAI API key found, using rule-based decision
+✅ Selected Model: CHAINLADDER
+📝 Reasoning: Standard chain-ladder method suitable for traditional triangle data with clear development pattern
+
+📐 STEP 4: ACTUARIAL MODELING
+------------------------------
+🔧 Building cumulative triangle...
+📊 Computing development factors...
+🎯 Projecting ultimate claims...
+💰 Calculating reserves...
+✅ Chain-Ladder analysis complete
+
+📈 STEP 5: VISUALIZATION GENERATION
+------------------------------
+
+==================================================
+GENERATING VISUALIZATIONS
+==================================================
+INFO:     127.0.0.1:50198 - "GET /status/20251002-204935-d743068e?tail_lines=10 HTTP/1.1" 200 OK
+Triangle heatmap saved to outputs/triangle.png
+Reserves chart saved to outputs/reserves.png
+Development factors chart saved to outputs/development_factors.png
+Summary table saved to outputs/summary_table.png
+==================================================
+
+📝 STEP 6: AI-POWERED EXPLANATION
+------------------------------
+📄 Executive summary saved to outputs/explanation_20251002_204935.txt
+
+🎉 ANALYSIS COMPLETE!
+============================================================
+📊 Total Reserve Required: $941
+📈 Ultimate Claims: $15,291
+📋 Reports saved to outputs/ directory
+🤖 AI-powered insights included
+============================================================
+INFO:     127.0.0.1:50198 - "GET /status/20251002-204935-d743068e?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50198 - "OPTIONS /results/20251002-204935-d743068e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50198 - "GET /results/20251002-204935-d743068e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50219 - "POST /upload HTTP/1.1" 200 OK
+
+============================================================
+🚀 RISIAN - AGENTIC ACTUARIAL ANALYSIS
+============================================================
+
+📊 STEP 1: DATA INSPECTION
+------------------------------
+🔍 Loading and inspecting data...
+==================================================
+DATA INSPECTION REPORT
+==================================================
+Shape: (16, 4)
+
+Null values:
+AccidentYear       0
+DevYear            0
+IncrementalPaid    0
+Premium            0
+dtype: int64
+
+Accident Years: [np.int64(2017), np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022)]
+Development Years: [np.int64(0), np.int64(1), np.int64(2), np.int64(3)]
+
+Basic Statistics:
+       IncrementalPaid      Premium
+count        16.000000    16.000000
+mean        896.875000  1256.250000
+std         261.705146    47.871355
+min         400.000000  1200.000000
+25%         750.000000  1200.000000
+50%         925.000000  1250.000000
+75%        1100.000000  1300.000000
+max        1250.000000  1350.000000
+
+First few rows:
+   AccidentYear  DevYear  IncrementalPaid  Premium
+0          2020        0             1200     1300
+1          2020        1              900     1300
+2          2020        2              600     1300
+3          2021        0             1100     1250
+4          2021        1              800     1250
+==================================================
+
+🧹 STEP 2: DATA CLEANING
+------------------------------
+✅ Data cleaned successfully
+
+🤖 STEP 3: AI MODEL SELECTION
+------------------------------
+🤖 LLM Agent: No OpenAI API key found, using rule-based decision
+✅ Selected Model: CHAINLADDER
+📝 Reasoning: Standard chain-ladder method suitable for traditional triangle data with clear development pattern
+
+📐 STEP 4: ACTUARIAL MODELING
+------------------------------
+🔧 Building cumulative triangle...
+📊 Computing development factors...
+🎯 Projecting ultimate claims...
+💰 Calculating reserves...
+✅ Chain-Ladder analysis complete
+
+📈 STEP 5: VISUALIZATION GENERATION
+------------------------------
+
+==================================================
+GENERATING VISUALIZATIONS
+==================================================
+INFO:     127.0.0.1:50219 - "OPTIONS /status/20251002-205004-851841c5?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50219 - "GET /status/20251002-205004-851841c5?tail_lines=10 HTTP/1.1" 200 OK
+Triangle heatmap saved to outputs/triangle.png
+Reserves chart saved to outputs/reserves.png
+Development factors chart saved to outputs/development_factors.png
+Summary table saved to outputs/summary_table.png
+==================================================
+
+📝 STEP 6: AI-POWERED EXPLANATION
+------------------------------
+📄 Executive summary saved to outputs/explanation_20251002_205005.txt
+
+🎉 ANALYSIS COMPLETE!
+============================================================
+📊 Total Reserve Required: $941
+📈 Ultimate Claims: $15,291
+📋 Reports saved to outputs/ directory
+🤖 AI-powered insights included
+============================================================
+INFO:     127.0.0.1:50219 - "GET /status/20251002-205004-851841c5?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50219 - "OPTIONS /results/20251002-205004-851841c5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50219 - "GET /results/20251002-205004-851841c5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50523 - "GET /static/runs/20251002-205004-851841c5/development_factors.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50522 - "GET /static/runs/20251002-205004-851841c5/reserves.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50521 - "GET /static/runs/20251002-205004-851841c5/triangle.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50522 - "GET /static/runs/20251002-205004-851841c5/summary_table.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51220 - "OPTIONS /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51220 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51294 - "GET /results/20251002-205004-851841c5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51296 - "GET /static/runs/20251002-205004-851841c5/reserves.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51299 - "GET /static/runs/20251002-205004-851841c5/triangle.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51300 - "GET /static/runs/20251002-205004-851841c5/development_factors.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51302 - "GET /static/runs/20251002-205004-851841c5/summary_table.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51308 - "OPTIONS /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51308 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51310 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51310 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51312 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51312 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51312 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51315 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51315 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51320 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51320 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51320 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51323 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51323 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51326 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51330 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51330 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51332 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51335 - "GET /static/runs/20251002-205004-851841c5/reserves.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51337 - "GET /static/runs/20251002-205004-851841c5/triangle.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51339 - "GET /static/runs/20251002-205004-851841c5/summary_table.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51340 - "GET /static/runs/20251002-205004-851841c5/development_factors.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51354 - "GET /download/20251002-205004-851841c5 HTTP/1.1" 500 Internal Server Error
+INFO:      - "GET /history HTTP/1.1" 200 OK
+INFO:      - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51443 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51529 - "POST /upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51529 - "OPTIONS /status/20251002-210241-e2074a66?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51529 - "GET /status/20251002-210241-e2074a66?tail_lines=10 HTTP/1.1" 200 OK
+
+============================================================
+🚀 RISIAN - AGENTIC ACTUARIAL ANALYSIS
+============================================================
+
+📊 STEP 1: DATA INSPECTION
+------------------------------
+🔍 Loading and inspecting data...
+==================================================
+DATA INSPECTION REPORT
+==================================================
+Shape: (16, 4)
+
+Null values:
+AccidentYear       0
+DevYear            0
+IncrementalPaid    0
+Premium            0
+dtype: int64
+
+Accident Years: [np.int64(2017), np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022)]
+Development Years: [np.int64(0), np.int64(1), np.int64(2), np.int64(3)]
+
+Basic Statistics:
+       IncrementalPaid      Premium
+count        16.000000    16.000000
+mean        896.875000  1256.250000
+std         261.705146    47.871355
+min         400.000000  1200.000000
+25%         750.000000  1200.000000
+50%         925.000000  1250.000000
+75%        1100.000000  1300.000000
+max        1250.000000  1350.000000
+
+First few rows:
+   AccidentYear  DevYear  IncrementalPaid  Premium
+0          2020        0             1200     1300
+1          2020        1              900     1300
+2          2020        2              600     1300
+3          2021        0             1100     1250
+4          2021        1              800     1250
+==================================================
+
+🧹 STEP 2: DATA CLEANING
+------------------------------
+✅ Data cleaned successfully
+
+🤖 STEP 3: AI MODEL SELECTION
+------------------------------
+🤖 LLM Agent: No OpenAI API key found, using rule-based decision
+✅ Selected Model: CHAINLADDER
+📝 Reasoning: Standard chain-ladder method suitable for traditional triangle data with clear development pattern
+
+📐 STEP 4: ACTUARIAL MODELING
+------------------------------
+🔧 Building cumulative triangle...
+📊 Computing development factors...
+🎯 Projecting ultimate claims...
+💰 Calculating reserves...
+✅ Chain-Ladder analysis complete
+
+📈 STEP 5: VISUALIZATION GENERATION
+------------------------------
+
+==================================================
+GENERATING VISUALIZATIONS
+==================================================
+Triangle heatmap saved to outputs/triangle.png
+Reserves chart saved to outputs/reserves.png
+Development factors chart saved to outputs/development_factors.png
+Summary table saved to outputs/summary_table.png
+==================================================
+
+📝 STEP 6: AI-POWERED EXPLANATION
+------------------------------
+📄 Executive summary saved to outputs/explanation_20251002_210241.txt
+
+🎉 ANALYSIS COMPLETE!
+============================================================
+📊 Total Reserve Required: $941
+📈 Ultimate Claims: $15,291
+📋 Reports saved to outputs/ directory
+🤖 AI-powered insights included
+============================================================
+INFO:     127.0.0.1:51529 - "GET /status/20251002-210241-e2074a66?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51529 - "OPTIONS /results/20251002-210241-e2074a66 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51529 - "GET /results/20251002-210241-e2074a66 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51535 - "GET /static/runs/20251002-210241-e2074a66/reserves.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51533 - "GET /static/runs/20251002-210241-e2074a66/triangle.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51536 - "GET /static/runs/20251002-210241-e2074a66/development_factors.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51537 - "GET /static/runs/20251002-210241-e2074a66/summary_table.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51541 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51545 - "POST /upload HTTP/1.1" 200 OK
+
+============================================================
+🚀 RISIAN - AGENTIC ACTUARIAL ANALYSIS
+============================================================
+
+📊 STEP 1: DATA INSPECTION
+------------------------------
+🔍 Loading and inspecting data...
+==================================================
+DATA INSPECTION REPORT
+==================================================
+Shape: (16, 4)
+
+Null values:
+AccidentYear       0
+DevYear            0
+IncrementalPaid    0
+Premium            0
+dtype: int64
+
+Accident Years: [np.int64(2017), np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022)]
+Development Years: [np.int64(0), np.int64(1), np.int64(2), np.int64(3)]
+
+Basic Statistics:
+       IncrementalPaid      Premium
+count        16.000000    16.000000
+mean        896.875000  1256.250000
+std         261.705146    47.871355
+min         400.000000  1200.000000
+25%         750.000000  1200.000000
+50%         925.000000  1250.000000
+75%        1100.000000  1300.000000
+max        1250.000000  1350.000000
+
+First few rows:
+   AccidentYear  DevYear  IncrementalPaid  Premium
+0          2020        0             1200     1300
+1          2020        1              900     1300
+2          2020        2              600     1300
+3          2021        0             1100     1250
+4          2021        1              800     1250
+==================================================
+
+🧹 STEP 2: DATA CLEANING
+------------------------------
+✅ Data cleaned successfully
+
+🤖 STEP 3: AI MODEL SELECTION
+------------------------------
+🤖 LLM Agent: No OpenAI API key found, using rule-based decision
+✅ Selected Model: CHAINLADDER
+📝 Reasoning: Standard chain-ladder method suitable for traditional triangle data with clear development pattern
+
+📐 STEP 4: ACTUARIAL MODELING
+------------------------------
+🔧 Building cumulative triangle...
+📊 Computing development factors...
+🎯 Projecting ultimate claims...
+💰 Calculating reserves...
+✅ Chain-Ladder analysis complete
+
+📈 STEP 5: VISUALIZATION GENERATION
+------------------------------
+
+==================================================
+GENERATING VISUALIZATIONS
+==================================================
+INFO:     127.0.0.1:51545 - "OPTIONS /status/20251002-210309-2ad4f1d2?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51545 - "GET /status/20251002-210309-2ad4f1d2?tail_lines=10 HTTP/1.1" 200 OK
+Triangle heatmap saved to outputs/triangle.png
+Reserves chart saved to outputs/reserves.png
+Development factors chart saved to outputs/development_factors.png
+Summary table saved to outputs/summary_table.png
+==================================================
+
+📝 STEP 6: AI-POWERED EXPLANATION
+------------------------------
+📄 Executive summary saved to outputs/explanation_20251002_210310.txt
+
+🎉 ANALYSIS COMPLETE!
+============================================================
+📊 Total Reserve Required: $941
+📈 Ultimate Claims: $15,291
+📋 Reports saved to outputs/ directory
+🤖 AI-powered insights included
+============================================================
+INFO:     127.0.0.1:51547 - "GET /status/20251002-210309-2ad4f1d2?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51547 - "OPTIONS /results/20251002-210309-2ad4f1d2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51547 - "GET /results/20251002-210309-2ad4f1d2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51551 - "GET /static/runs/20251002-210309-2ad4f1d2/triangle.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51553 - "GET /static/runs/20251002-210309-2ad4f1d2/reserves.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51554 - "GET /static/runs/20251002-210309-2ad4f1d2/development_factors.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51555 - "GET /static/runs/20251002-210309-2ad4f1d2/summary_table.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51559 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51559 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51561 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51561 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51589 - "POST /upload HTTP/1.1" 200 OK
+
+============================================================
+🚀 RISIAN - AGENTIC ACTUARIAL ANALYSIS
+============================================================
+
+📊 STEP 1: DATA INSPECTION
+------------------------------
+🔍 Loading and inspecting data...
+==================================================
+DATA INSPECTION REPORT
+==================================================
+Shape: (16, 4)
+
+Null values:
+AccidentYear       0
+DevYear            0
+IncrementalPaid    0
+Premium            0
+dtype: int64
+
+Accident Years: [np.int64(2017), np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022)]
+Development Years: [np.int64(0), np.int64(1), np.int64(2), np.int64(3)]
+
+Basic Statistics:
+INFO:     127.0.0.1:51589 - "OPTIONS /status/20251002-210617-886c1656?tail_lines=10 HTTP/1.1" 200 OK
+       IncrementalPaid      Premium
+count        16.000000    16.000000
+mean        896.875000  1256.250000
+std         261.705146    47.871355
+min         400.000000  1200.000000
+25%         750.000000  1200.000000
+50%         925.000000  1250.000000
+75%        1100.000000  1300.000000
+max        1250.000000  1350.000000
+
+First few rows:
+   AccidentYear  DevYear  IncrementalPaid  Premium
+0          2020        0             1200     1300
+1          2020        1              900     1300
+2          2020        2              600     1300
+3          2021        0             1100     1250
+4          2021        1              800     1250
+==================================================
+
+🧹 STEP 2: DATA CLEANING
+------------------------------
+✅ Data cleaned successfully
+
+🤖 STEP 3: AI MODEL SELECTION
+------------------------------
+🤖 LLM Agent: No OpenAI API key found, using rule-based decision
+✅ Selected Model: CHAINLADDER
+📝 Reasoning: Standard chain-ladder method suitable for traditional triangle data with clear development pattern
+
+📐 STEP 4: ACTUARIAL MODELING
+------------------------------
+🔧 Building cumulative triangle...
+INFO:     127.0.0.1:51591 - "GET /status/20251002-210617-886c1656?tail_lines=10 HTTP/1.1" 200 OK
+📊 Computing development factors...
+🎯 Projecting ultimate claims...
+💰 Calculating reserves...
+✅ Chain-Ladder analysis complete
+
+📈 STEP 5: VISUALIZATION GENERATION
+------------------------------
+
+==================================================
+GENERATING VISUALIZATIONS
+==================================================
+Triangle heatmap saved to outputs/triangle.png
+Reserves chart saved to outputs/reserves.png
+Development factors chart saved to outputs/development_factors.png
+Summary table saved to outputs/summary_table.png
+==================================================
+
+📝 STEP 6: AI-POWERED EXPLANATION
+------------------------------
+📄 Executive summary saved to outputs/explanation_20251002_210618.txt
+
+🎉 ANALYSIS COMPLETE!
+============================================================
+📊 Total Reserve Required: $941
+📈 Ultimate Claims: $15,291
+📋 Reports saved to outputs/ directory
+🤖 AI-powered insights included
+============================================================
+INFO:     127.0.0.1:51591 - "GET /status/20251002-210617-886c1656?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51591 - "OPTIONS /results/20251002-210617-886c1656 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51591 - "GET /results/20251002-210617-886c1656 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51595 - "GET /static/runs/20251002-210617-886c1656/triangle.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51597 - "GET /static/runs/20251002-210617-886c1656/reserves.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51598 - "GET /static/runs/20251002-210617-886c1656/development_factors.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51599 - "GET /static/runs/20251002-210617-886c1656/summary_table.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51601 - "OPTIONS /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51601 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51603 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51603 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51605 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51605 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51605 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51609 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51609 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51611 - "OPTIONS /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51611 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51611 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51611 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51613 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51613 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51615 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51615 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51615 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51618 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51618 - "GET /status/20251002-121736-be1a58da?tail_lines=10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51675 - "GET / HTTP/1.1" 200 OK
