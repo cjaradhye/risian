@@ -1,5 +1,32 @@
 [
   {
+    "run_id": "20251004-002120-c46a24e2",
+    "timestamp": "2025-10-04T00:21:20.115466",
+    "filename": "sample_claims_data.csv",
+    "status": "completed",
+    "model": "CHAINLADDER",
+    "total_reserves": 940.5724720812518,
+    "finished_at": "2025-10-04T00:21:21.039779"
+  },
+  {
+    "run_id": "20251004-001752-cadbec8a",
+    "timestamp": "2025-10-04T00:17:52.266665",
+    "filename": "sample_claims_data.csv",
+    "status": "completed",
+    "model": "CHAINLADDER",
+    "total_reserves": 940.5724720812518,
+    "finished_at": "2025-10-04T00:17:53.221986"
+  },
+  {
+    "run_id": "20251004-000950-f20c33de",
+    "timestamp": "2025-10-04T00:09:50.178444",
+    "filename": "sample_claims_data.csv",
+    "status": "completed",
+    "model": "CHAINLADDER",
+    "total_reserves": 940.5724720812518,
+    "finished_at": "2025-10-04T00:09:51.829891"
+  },
+  {
     "run_id": "20251003-233129-482b363a",
     "timestamp": "2025-10-03T23:31:29.237743",
     "filename": "sample_claims_data.csv",
