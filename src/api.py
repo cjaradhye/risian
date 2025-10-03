@@ -374,18 +374,36 @@ def run_pipeline_wrapper(run_id: str, input_csv_path: str):
         update_runs_index(run_id, status)
         
         # Create results.json for the frontend
+        cum_triangle = results["triangle"]
+        factors = results["factors"]
+        reserves = results["reserves"]
+        
         results_data = {
             "run_id": run_id,
             "model": "CHAINLADDER",
             "reason": "Standard chain-ladder method suitable for traditional triangle data",
             "total_reserves": float(results["total_reserves"]),
             "ultimate_claims": float(results["ultimates"].sum()),
+            "reserve_ratio": float((results["total_reserves"] / results["ultimates"].sum()) * 100),
             "explanation": status.get("explanation", "Analysis completed successfully"),
             "plots": {
                 "triangle": f"/static/runs/{run_id}/triangle.png",
                 "reserves": f"/static/runs/{run_id}/reserves.png",
                 "development_factors": f"/static/runs/{run_id}/development_factors.png",
                 "summary_table": f"/static/runs/{run_id}/summary_table.png"
+            },
+            "metrics": {
+                "accident_years": sorted(list(map(int, cum_triangle.index.tolist()))),
+                "development_periods": list(range(cum_triangle.shape[1])),
+                "development_factors": [float(f) for f in factors],
+                "triangle_shape": {
+                    "rows": cum_triangle.shape[0],
+                    "columns": cum_triangle.shape[1]
+                },
+                "reserves_by_year": {
+                    str(year): float(reserve) 
+                    for year, reserve in zip(reserves.index, reserves.values)
+                }
             }
         }
         
